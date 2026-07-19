@@ -1,0 +1,318 @@
+[
+  {
+    "id": "prod-1",
+    "name": "Aether ANC Studio Headphones",
+    "brand": "Aero",
+    "itemCode": "AE-ANC-80",
+    "sku": "SKU-AERO-ANC-01",
+    "category": "Audio",
+    "subcategory": "Over-Ear Headphones",
+    "shortDescription": "Active noise-canceling headphones with spatial audio and a custom-tuned 40mm dynamic driver system.",
+    "fullDescription": "Crafted for the purist, the Aether ANC Studio Headphones deliver unmatched sound reproduction with hybrid active noise cancellation. Featuring precision-milled aluminum ear cups, memory foam cushions clad in breathable mesh fabric, and custom 40mm transducers. The ultra-low distortion drivers combined with high-resolution Bluetooth 5.3 streaming deliver deep bass and detailed high-end sparkle. Integrated spatial tracking aligns audio to your head movements for an immersive cinematic listening experience.",
+    "features": [
+      "Hybrid Active Noise Cancellation (ANC) with transparency mode",
+      "Custom-engineered 40mm dynamic transducers",
+      "Up to 45 hours of continuous battery life with fast charge",
+      "High-res audio streaming via LDAC, AAC, and aptX Adaptive",
+      "Multi-point connectivity for seamless switching between devices",
+      "Five beamforming microphones for crystal-clear call quality"
+    ],
+    "specifications": {
+      "Frequency Response": "4Hz - 40kHz",
+      "Driver Size": "40mm Dynamic",
+      "Connectivity": "Bluetooth 5.3 / 3.5mm Analog / USB-C Audio",
+      "Battery Life": "45 hours (ANC off), 35 hours (ANC on)",
+      "Charging Time": "1.5 hours to full, 10 min for 5 hours",
+      "Weight": "285g",
+      "Codec Support": "LDAC, AAC, SBC, aptX Adaptive"
+    },
+    "stockQuantity": 42,
+    "stockStatus": "In Stock",
+    "images": [
+      "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?q=80&w=800&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1546435770-a3e426bf472b?q=80&w=800&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1484704849700-f032a568e944?q=80&w=800&auto=format&fit=crop"
+    ],
+    "createdDate": "2026-01-10T12:00:00Z",
+    "updatedDate": "2026-07-12T09:30:00Z",
+    "featured": true,
+    "tags": [
+      "Best Seller",
+      "ANC",
+      "Wireless",
+      "Studio"
+    ],
+    "slug": "aether-anc-studio-headphones",
+    "oldSlugs": []
+  },
+  {
+    "id": "prod-2",
+    "name": "Horizon Gasket Mechanical Keyboard",
+    "brand": "Lumina",
+    "itemCode": "LM-KEY-HZ75",
+    "sku": "SKU-LUM-HZ75",
+    "category": "Input Devices",
+    "subcategory": "Mechanical Keyboards",
+    "shortDescription": "A premium 75% hot-swappable mechanical keyboard featuring solid brass weight and custom linear switches.",
+    "fullDescription": "The Horizon Mechanical Keyboard is a masterpiece of tactile art. Engineered with a premium isolation gasket mount structure, a sandblasted solid brass weight plate, and a CNC-machined anodized aluminum housing. It features pre-lubed Lumina Linear Custom switches (45g actuation) and double-shot PBT keycaps in an elegant dual-tone gray. The interior is packed with sound-absorbing IXPE foam and custom silicone dampening pads, achieving a deep, clean \"marbly\" acoustic typing sound.",
+    "features": [
+      "CNC-machined 6063 aluminum chassis with brass weight",
+      "Gasket mounted layout with custom polycarbonate plate",
+      "Hot-swappable 5-pin PCB supports both 3-pin and 5-pin switches",
+      "Pre-lubricated Lumina Linear switches & screw-in stabilizers",
+      "Tri-mode connectivity: 2.4GHz wireless, Bluetooth 5.1, and USB-C",
+      "Fully customizable RGB backlighting and custom rotary encoder dial"
+    ],
+    "specifications": {
+      "Layout": "75% Compact (82 Keys + 1 Rotary Knob)",
+      "Case Material": "CNC Anodized 6063 Aluminum",
+      "Switches": "Lumina Linear (Pre-lubed, 45g Force)",
+      "Stabilizers": "Screw-in PCB Mount (Lubed)",
+      "Battery Capacity": "4000mAh Lithium Polymer",
+      "Software Support": "QMK / VIA Configurable",
+      "Mounting Style": "Poron Gasket Mount"
+    },
+    "stockQuantity": 12,
+    "stockStatus": "Low Stock",
+    "images": [
+      "https://images.unsplash.com/photo-1618384887929-16ec33fab9ef?q=80&w=800&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1587829741301-dc798b83add3?q=80&w=800&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1595225476474-87563907a212?q=80&w=800&auto=format&fit=crop"
+    ],
+    "createdDate": "2026-02-15T10:00:00Z",
+    "updatedDate": "2026-07-14T14:20:00Z",
+    "featured": true,
+    "tags": [
+      "Custom",
+      "Mechanical",
+      "75%",
+      "Premium Tech"
+    ],
+    "slug": "horizon-gasket-mechanical-keyboard",
+    "oldSlugs": []
+  },
+  {
+    "id": "prod-3",
+    "name": "Vertex Walnut Desk Shelf System",
+    "brand": "Strukt",
+    "itemCode": "ST-DSK-VTX",
+    "sku": "SKU-STR-VTX-01",
+    "category": "Workspace",
+    "subcategory": "Desk Organization",
+    "shortDescription": "Solid American Walnut desk monitor stand with integrated aluminum accessory trays and a wool felt backing.",
+    "fullDescription": "Elevate your workspace with the Vertex Desk Shelf System. Carved from solid, FSC-certified American Walnut wood and hand-finished in premium natural oils, this desk shelf provides a stable, dual-monitor platform that restores valuable desk real estate. The structural supports are crafted from 5052 bead-blasted aluminum with heavy wool felt bases to prevent scratching. Designed with a modular underside channel that accommodates our companion aluminum organizer trays, keeping your charging cables and stationery neatly out of sight.",
+    "features": [
+      "Solid FSC American Walnut wood construction (no veneer)",
+      "Bead-blasted 5052 aluminum support legs with felt isolation pads",
+      "Supports dual 27-inch monitors or a single heavy ultra-wide (up to 40kg)",
+      "Under-shelf clearance channel for low-profile keyboards and laptops",
+      "Eco-friendly hand-rubbed natural oil finish",
+      "Modular slots for custom cable guides and accessories"
+    ],
+    "specifications": {
+      "Dimensions": "115cm x 22cm x 11cm",
+      "Material": "Solid Walnut Wood, 5052 Aluminum, Merino Wool Felt",
+      "Max Load Capacity": "40kg (88 lbs)",
+      "Wood Thickness": "20mm",
+      "Under-shelf Clearance": "9cm",
+      "Finish": "Satin Natural Oil"
+    },
+    "stockQuantity": 5,
+    "stockStatus": "Low Stock",
+    "images": [
+      "https://images.unsplash.com/photo-1518455027359-f3f8164ba6bd?q=80&w=800&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1593642532842-98d0fd5ebc1a?q=80&w=800&auto=format&fit=crop"
+    ],
+    "createdDate": "2026-03-01T08:00:00Z",
+    "updatedDate": "2026-06-30T11:45:00Z",
+    "featured": true,
+    "tags": [
+      "Minimalist",
+      "Ergonomic",
+      "Solid Wood"
+    ],
+    "slug": "vertex-walnut-desk-shelf-system",
+    "oldSlugs": []
+  },
+  {
+    "id": "prod-4",
+    "name": "Omni Trio Wireless Charging Dock",
+    "brand": "Lumina",
+    "itemCode": "LM-PWR-OM3",
+    "sku": "SKU-LUM-OM3",
+    "category": "Power & Charging",
+    "subcategory": "Wireless Docks",
+    "shortDescription": "3-in-1 multi-device fast wireless charging dock made from aerospace grade aluminum and tempered glass.",
+    "fullDescription": "Simplify your charging ritual with the Omni Trio Dock. Precision-milled from a single block of aerospace-grade 6000-series aluminum and topped with high-strength tempered glass panels. The Omni Trio utilizes dual MagSafe-compatible Qi2 wireless coils that charge a smartphone at up to 15W, alongside a fast-charging magnetic puck for Apple Watch, and a dedicated 5W Qi tray for wireless earbuds. Power is delivered via an integrated thermal management system that protects your devices from overheating while charging at maximum speeds.",
+    "features": [
+      "Qi2 Certified fast wireless charging (15W primary, 15W secondary, 5W accessory)",
+      "Precision CNC-machined aluminum base with tempered glass landing pads",
+      "Integrated high-strength neodymium magnets for perfect alignments",
+      "Advanced multi-protection safety suite with smart temperature control",
+      "Includes a premium 45W GaN USB-C wall adapter and braided nylon cable",
+      "Sleek, weighted design that stays securely in place when removing devices"
+    ],
+    "specifications": {
+      "Input": "USB-C, 15V/3A (Requires 30W+ GaN Charger)",
+      "Total Output": "Up to 35W Max",
+      "Materials": "Aerospace Aluminum, Tempered Glass, Anti-slip Silicone",
+      "Dimensions": "18cm x 9cm x 1.4cm",
+      "Charging Efficiency": "> 78%",
+      "Weight": "310g"
+    },
+    "stockQuantity": 124,
+    "stockStatus": "In Stock",
+    "images": [
+      "https://images.unsplash.com/photo-1622445262465-2481c4574875?q=80&w=800&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1583863788434-e58a36330cf0?q=80&w=800&auto=format&fit=crop"
+    ],
+    "createdDate": "2026-04-10T14:00:00Z",
+    "updatedDate": "2026-07-10T16:15:00Z",
+    "featured": false,
+    "tags": [
+      "Fast Charge",
+      "Qi2",
+      "MagSafe",
+      "Aluminum"
+    ],
+    "slug": "omni-trio-wireless-charging-dock",
+    "oldSlugs": []
+  },
+  {
+    "id": "prod-5",
+    "name": "Zenith Smart Architectural Lamp",
+    "brand": "Aero",
+    "itemCode": "AE-LT-ZNTH",
+    "sku": "SKU-AERO-ZNTH",
+    "category": "Lighting",
+    "subcategory": "Smart Lamps",
+    "shortDescription": "Tall minimalist ambient lamp featuring dynamic dual-zone illumination, adjustable color temperatures, and smart home control.",
+    "fullDescription": "The Zenith Smart Architectural Lamp is a towering example of minimalist lighting. Utilizing dual-zone LED modules enclosed in an extruded frosted diffuser, it casts soft, indirect ambient wash onto walls while projecting crisp functional downward task lighting. Dynamic circadian lighting automation adjusts color temperatures from a warm 1800K amber sunset glow to a highly alert 6500K daylight. Fully controllable via touch-sensitive physical slider on the stem, voice control (Google Home/Alexa), or the Lumina Smart Home ecosystem over Wi-Fi.",
+    "features": [
+      "Dual-zone illumination: independent ambient wash and focused task lighting",
+      "Adjustable white spectrum from ultra-warm 1800K up to crisp 6500K",
+      "High Color Rendering Index (CRI > 95) for incredibly natural skin tones",
+      "Premium extruded aluminum alloy body with heavy cast-iron base stability",
+      "Touch-capacitive slide dimmer and color temperature control on-stem",
+      "Seamless smart home integration: Google Home, HomeKit, and Alexa over Wi-Fi"
+    ],
+    "specifications": {
+      "Height": "145cm",
+      "Base Diameter": "22cm",
+      "Luminous Flux": "1800 Lumens Max",
+      "CRI": "97 Ra",
+      "Power Consumption": "28W at full brightness",
+      "Expected Lifespan": "50,000 hours",
+      "Connectivity": "Wi-Fi 2.4GHz / Bluetooth LE"
+    },
+    "stockQuantity": 0,
+    "stockStatus": "Out of Stock",
+    "images": [
+      "https://images.unsplash.com/photo-1507643199731-1e231299a5ff?q=80&w=800&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1513506003901-1e6a229e2d15?q=80&w=800&auto=format&fit=crop"
+    ],
+    "createdDate": "2026-05-05T09:00:00Z",
+    "updatedDate": "2026-07-01T10:00:00Z",
+    "featured": false,
+    "tags": [
+      "Smart Home",
+      "Circadian",
+      "LED",
+      "Premium Space"
+    ],
+    "slug": "zenith-smart-architectural-lamp",
+    "oldSlugs": []
+  },
+  {
+    "id": "prod-6",
+    "name": "Modulus Desk Cable Organizer",
+    "brand": "Strukt",
+    "itemCode": "ST-DSK-MDL",
+    "sku": "SKU-STR-MDL-03",
+    "category": "Workspace",
+    "subcategory": "Cable Management",
+    "shortDescription": "Magnetic desk wire manager milled from solid aircraft-grade block aluminum, featuring adjustable silicone routing slots.",
+    "fullDescription": "The Modulus Cable Organizer tames desk clutter with magnetic precision. Milled from a single block of solid aircraft-grade 6061-T6 aluminum, it possesses a substantial weight and non-slip rubberized microsuction base that clings securely to any desk surface without residue. It features heavy-duty embedded rare-earth magnets that hold four customizable steel-reinforced silicone cable collars in place, allowing you to easily snap charging lines on and off the central dock.",
+    "features": [
+      "Solid CNC-milled 6061-T6 aluminum docking bar",
+      "Microsuction rubberized base anchors to glass, wood, or lacquer surfaces",
+      "Includes 4 steel-reinforced heavy-grade silicone magnetic cable collars",
+      "Corrosion-resistant bead-blasted anodized space gray finish",
+      "Organizes cables ranging from 2.5mm to 6mm in diameter",
+      "Compact, low-profile layout that integrates seamlessly on any desk shelf"
+    ],
+    "specifications": {
+      "Materials": "Anodized 6061-T6 Aluminum, Neodymium Magnets, Silicone",
+      "Dimensions": "12cm x 3.5cm x 1.8cm",
+      "Weight": "180g (Docking Bar)",
+      "Suction Technology": "Washable Microsuction Pad",
+      "Cable Collars": "4 Collars Included",
+      "Color Options": "Space Gray / Satin Silver"
+    },
+    "stockQuantity": 88,
+    "stockStatus": "In Stock",
+    "images": [
+      "https://images.unsplash.com/photo-1585776245991-cf89dd7fc73a?q=80&w=800&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1541123437800-1bb1317badc2?q=80&w=800&auto=format&fit=crop"
+    ],
+    "createdDate": "2026-05-20T11:00:00Z",
+    "updatedDate": "2026-07-13T15:50:00Z",
+    "featured": true,
+    "tags": [
+      "Minimalist",
+      "Magnetic",
+      "Alloy"
+    ],
+    "slug": "modulus-desk-cable-organizer",
+    "oldSlugs": []
+  },
+  {
+    "id": "prod-7",
+    "name": "Vespera Resonance Acoustic Guitar",
+    "brand": "Aero",
+    "itemCode": "AE-GTR-RES",
+    "sku": "SKU-AERO-GTR-RES",
+    "category": "Audio",
+    "subcategory": "Acoustic Guitars",
+    "shortDescription": "Handcrafted premium acoustic guitar with integrated carbon fiber resonance chamber and wireless preamp system.",
+    "fullDescription": "The Vespera Resonance Acoustic-Electric Guitar redefines acoustic sound design. Precision-engineered with an eco-sourced solid Sitka spruce top, aged East Indian Rosewood back and sides, and a revolutionary carbon fiber resonance internal core. This hybrid combination delivers incredible projection, crystal-clear high-frequency definition, and rich, deep lows that respond to every micro-touch. The integrated Smart Preamp features Bluetooth connectivity, allowing you to stream ambient backing tracks directly through the soundboard of the guitar or transmit delay and reverb effects wirelessly to any PA system without cables.",
+    "features": [
+      "Eco-sourced premium Solid Sitka Spruce soundboard",
+      "Solid East Indian Rosewood body back and sides",
+      "Carbon-fiber composite inner bracing and resonance tube system",
+      "Integrated wireless smart preamp with onboard DSP reverb, delay, and chorus",
+      "Soundboard-excitation speaker: plays backing tracks directly through the guitar body",
+      "Low-action ebony fingerboard with rounded high-comfort fret edges"
+    ],
+    "specifications": {
+      "Body Type": "Grand Auditorium with Venetian Cutaway",
+      "Top Wood": "Solid Sitka Spruce (AAA Grade)",
+      "Back & Sides": "Solid East Indian Rosewood",
+      "Bracing Pattern": "V-Class Resonance Composite Bracing",
+      "Electronics": "Vespera Smart Transduction Preamp with Bluetooth 5.2",
+      "Scale Length": "25.5 inches",
+      "Nut Width": "1.75 inches",
+      "Fingerboard": "African Ebony with Maple Binding"
+    },
+    "stockQuantity": 8,
+    "stockStatus": "Low Stock",
+    "images": [
+      "https://images.unsplash.com/photo-1510915361894-db8b60106cb1?q=80&w=800&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1550244109-c18742512130?q=80&w=800&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?q=80&w=800&auto=format&fit=crop"
+    ],
+    "createdDate": "2026-06-01T08:00:00Z",
+    "updatedDate": "2026-07-16T10:00:00Z",
+    "featured": true,
+    "tags": [
+      "Premium",
+      "Smart Tech",
+      "Acoustic",
+      "Handcrafted"
+    ],
+    "slug": "gguitar",
+    "oldSlugs": [
+      "guitar"
+    ]
+  }
+]

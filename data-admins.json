@@ -1,0 +1,31 @@
+[
+  {
+    "id": "admin-super",
+    "email": "master@company.com",
+    "username": "master",
+    "password": "admin",
+    "role": "super"
+  },
+  {
+    "id": "admin-general",
+    "email": "admin@company.com",
+    "username": "admin",
+    "password": "admin",
+    "role": "admin"
+  },
+  {
+    "id": "admin-1784189800307",
+    "email": "cadetsharfi@gmail.com",
+    "username": "sharfi35",
+    "password": "1914",
+    "role": "admin"
+  },
+  {
+    "id": "admin-sharfiria",
+    "email": "sharfiria@gmail.com",
+    "username": "sharfiria",
+    "password": "1914",
+    "role": "super",
+    "fullName": "Sharfi Ria"
+  }
+]

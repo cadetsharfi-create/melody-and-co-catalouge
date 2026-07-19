@@ -1,0 +1,86 @@
+{
+  "entities": {
+    "Product": {
+      "title": "Product",
+      "description": "A premium product listed in the catalog",
+      "type": "object",
+      "properties": {
+        "id": { "type": "string", "description": "Unique identifier of the product" },
+        "name": { "type": "string", "description": "The name of the product" },
+        "brand": { "type": "string", "description": "Brand name of the product" },
+        "itemCode": { "type": "string", "description": "Internal model/item code" },
+        "sku": { "type": "string", "description": "Stock Keeping Unit code" },
+        "category": { "type": "string", "description": "Category name" },
+        "subcategory": { "type": "string", "description": "Subcategory name" },
+        "shortDescription": { "type": "string", "description": "Short summary of the product" },
+        "fullDescription": { "type": "string", "description": "Detailed description of the product" },
+        "features": { "type": "array", "description": "Key bullet highlights" },
+        "specifications": { "type": "object", "description": "Key-value pair specs" },
+        "stockQuantity": { "type": "number", "description": "Stock quantity available" },
+        "stockStatus": { "type": "string", "enum": ["In Stock", "Low Stock", "Out of Stock"] },
+        "images": { "type": "array", "description": "Image URLs" },
+        "createdDate": { "type": "string", "format": "date-time" },
+        "updatedDate": { "type": "string", "format": "date-time" },
+        "featured": { "type": "boolean" },
+        "tags": { "type": "array" }
+      },
+      "required": ["id", "name", "brand", "category", "stockQuantity", "stockStatus", "images"]
+    },
+    "Category": {
+      "title": "Category",
+      "description": "Product category definition",
+      "type": "object",
+      "properties": {
+        "id": { "type": "string" },
+        "name": { "type": "string" },
+        "slug": { "type": "string" },
+        "description": { "type": "string" }
+      },
+      "required": ["id", "name", "slug"]
+    },
+    "Settings": {
+      "title": "Settings",
+      "description": "Application settings and branding",
+      "type": "object",
+      "properties": {
+        "id": { "type": "string" },
+        "customLogo": { "type": "string" },
+        "customName": { "type": "string" },
+        "customColors": { "type": "object" },
+        "customTexts": { "type": "object" }
+      },
+      "required": ["id"]
+    },
+    "AdminAccount": {
+      "title": "AdminAccount",
+      "description": "Admin console access accounts",
+      "type": "object",
+      "properties": {
+        "id": { "type": "string" },
+        "email": { "type": "string", "format": "email" },
+        "username": { "type": "string" },
+        "password": { "type": "string" },
+        "role": { "type": "string", "enum": ["super", "admin"] }
+      },
+      "required": ["id", "email", "username", "role"]
+    }
+  },
+  "firestore": {
+    "products/{productId}": {
+      "schema": "Product",
+      "description": "Store listing for products"
+    },
+    "categories/{categoryId}": {
+      "schema": "Category",
+      "description": "Store product categories"
+    },
+    "settings/{settingId}": {
+      "schema": "Settings",
+      "description": "Global custom branding and text settings"
+    },
+    "admins/{adminId}": {
+      "schema": "AdminAccount",
+      "description": "Admin accounts registry"
+    }
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "name": "Melody & Co. Catalog",
+  "description": "Premium acoustics, workspace design, and product catalog for Melody & Co., featuring dynamic search filtering, comprehensive specifications, and an administrative control suite.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

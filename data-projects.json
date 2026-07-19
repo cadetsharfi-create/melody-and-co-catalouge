@@ -1,0 +1,68 @@
+[
+  {
+    "id": "proj-1",
+    "title": "Vespera Sound Lab",
+    "description": "Full-scale acoustic panel installation and studio workstation integration for a high-end sound mastering suite.",
+    "image": "https://images.unsplash.com/photo-1598653222000-6b7b7a552625?q=80&w=800&auto=format&fit=crop",
+    "category": "Acoustic Treatment",
+    "completionDate": "2026-03",
+    "clientName": "Vespera Audio Inc.",
+    "location": "Austin, TX",
+    "brand": "Aero",
+    "gallery": [
+      "https://images.unsplash.com/photo-1598653222000-6b7b7a552625?q=80&w=800&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?q=80&w=800&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1510915361894-db8b60106cb1?q=80&w=800&auto=format&fit=crop"
+    ],
+    "productsUsed": [
+      "prod-1",
+      "prod-7"
+    ],
+    "documents": [
+      { "title": "Acoustic Analysis Report", "url": "https://example.com/reports/acoustic-analysis.pdf" },
+      { "title": "Material Safety Certificate", "url": "https://example.com/certs/materials.pdf" }
+    ]
+  },
+  {
+    "id": "proj-2",
+    "title": "Apex Developer Command Center",
+    "description": "Designed a multi-monitor floating desk setup with integrated high-speed GaN charging and premium walnut desk organizers.",
+    "image": "https://images.unsplash.com/photo-1547082299-de196ea013d6?q=80&w=800&auto=format&fit=crop",
+    "category": "Workspace Ergonomics",
+    "completionDate": "2026-05",
+    "clientName": "Apex Software Lab",
+    "location": "San Francisco, CA",
+    "brand": "Helix",
+    "gallery": [
+      "https://images.unsplash.com/photo-1547082299-de196ea013d6?q=80&w=800&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1502444109-c18742512130?q=80&w=800&auto=format&fit=crop"
+    ],
+    "productsUsed": [
+      "prod-2",
+      "prod-6"
+    ],
+    "documents": [
+      { "title": "Ergonomics Design Layout", "url": "https://example.com/layouts/ergonomics.pdf" }
+    ]
+  },
+  {
+    "id": "proj-3",
+    "title": "Lumina Corporate Boardroom",
+    "description": "Acoustic ceiling baffles, ambient sound-reactive light bars, and modular charging tables for 24-person meeting space.",
+    "image": "https://images.unsplash.com/photo-1497366216548-37526070297c?q=80&w=800&auto=format&fit=crop",
+    "category": "Enterprise Acoustics",
+    "completionDate": "2026-06",
+    "clientName": "Lumina Energy Group",
+    "location": "New York, NY",
+    "brand": "Vespera",
+    "gallery": [
+      "https://images.unsplash.com/photo-1497366216548-37526070297c?q=80&w=800&auto=format&fit=crop"
+    ],
+    "productsUsed": [
+      "prod-3",
+      "prod-4",
+      "prod-5"
+    ],
+    "documents": []
+  }
+]
